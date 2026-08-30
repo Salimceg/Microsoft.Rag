@@ -1,0 +1,430 @@
+{
+  "generated_utc": "2026-08-29T18:16:29.880405+00:00",
+  "mode": "full-rag",
+  "configuration": {
+    "top_k": 3,
+    "min_similarity": 0.5,
+    "embedding_model": "qwen3-embedding-0.6b",
+    "chat_model": "qwen2.5-0.5b"
+  },
+  "summary": {
+    "total_cases": 17,
+    "passed_cases": 17,
+    "pass_rate_percent": 100.0,
+    "answerable_source_hit_rate_percent": 100.0,
+    "unanswerable_fallback_rate_percent": 100.0,
+    "average_retrieval_ms": 70.96,
+    "p95_retrieval_ms": 225.95,
+    "average_generation_ms": 1068.95,
+    "p95_generation_ms": 2028.03,
+    "average_total_ms": 762.65,
+    "responses_over_3_seconds": 0
+  },
+  "results": [
+    {
+      "id": "A01",
+      "category": "answerable",
+      "query": "What action is required when a gas leak reading exceeds 20% LEL?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7002675209637135,
+      "retrieved_sources": [
+        "01-gas-leak-detection.md",
+        "03-emergency-shutdown.md",
+        "01-gas-leak-detection.md"
+      ],
+      "retrieved_scores": [
+        0.7002675209637135,
+        0.6404274046621263,
+        0.6341447200882311
+      ],
+      "retrieval_ms": 225.95158399781212,
+      "generation_ms": 2028.0336670111865,
+      "total_ms": 2254.0321669948753,
+      "answer": "To detect a gas leak reading greater than 20% LEL, you must first ensure that all ignition sources are eliminated before starting the detection process. Additionally, you must maintain a safe distance of at least 3 meters from the source of the leak. Once this is done, you should also avoid approaching any other individuals who may be present in the vicinity. If the LEL reading exceeds 20%, you should immediately evacuate the area and contact emergency control.",
+      "error": null
+    },
+    {
+      "id": "A02",
+      "category": "answerable",
+      "query": "Which test medium must be used for a pneumatic strength pressure test?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7506651518749543,
+      "retrieved_sources": [
+        "06-pressure-testing.md",
+        "06-pressure-testing.md",
+        "06-pressure-testing.md"
+      ],
+      "retrieved_scores": [
+        0.7506651518749543,
+        0.6125821698081579,
+        0.5959275731015439
+      ],
+      "retrieval_ms": 77.28349999524653,
+      "generation_ms": 902.1165420126636,
+      "total_ms": 979.4132499955595,
+      "answer": "Air or nitrogen",
+      "error": null
+    },
+    {
+      "id": "A03",
+      "category": "answerable",
+      "query": "What oxygen range is acceptable before entering a confined space?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.6158377062179834,
+      "retrieved_sources": [
+        "08-confined-space-entry.md",
+        "08-confined-space-entry.md",
+        "08-confined-space-entry.md"
+      ],
+      "retrieved_scores": [
+        0.6158377062179834,
+        0.6155112681043452,
+        0.5903944161223704
+      ],
+      "retrieval_ms": 67.29054200695828,
+      "generation_ms": 844.0302910166793,
+      "total_ms": 911.3321250188164,
+      "answer": "The oxygen level should be between 19.5% and 23.5%.",
+      "error": null
+    },
+    {
+      "id": "A04",
+      "category": "answerable",
+      "query": "What should an engineer do when a gas detector displays fault code E04?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.6246959058699473,
+      "retrieved_sources": [
+        "09-fault-codes-gas-detectors.md"
+      ],
+      "retrieved_scores": [
+        0.6246959058699473
+      ],
+      "retrieval_ms": 82.24675001110882,
+      "generation_ms": 700.2715409907978,
+      "total_ms": 782.5286249862984,
+      "answer": "When a gas detector displays fault code E04, an engineer should immediately evacuate the immediate area to ensure safety. They should then notify the control room and avoid re-entry until the area has been safely ventilated and confirmed as safe.",
+      "error": null
+    },
+    {
+      "id": "A05",
+      "category": "answerable",
+      "query": "Below what percentage of nominal wall thickness should a pipeline reading be flagged?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.6396157285966426,
+      "retrieved_sources": [
+        "10-pipeline-integrity.md",
+        "10-pipeline-integrity.md",
+        "10-pipeline-integrity.md"
+      ],
+      "retrieved_scores": [
+        0.6396157285966426,
+        0.6237608956899907,
+        0.6235314219948713
+      ],
+      "retrieval_ms": 65.25741700897925,
+      "generation_ms": 1425.1509169989731,
+      "total_ms": 1490.440416004276,
+      "answer": "According to the procedure provided, a pipeline reading should be flagged as follows:\n\n**Minimum wall thickness:** per API 5L or design specification - Flag any reading below 87.5% of nominal wall thickness.",
+      "error": null
+    },
+    {
+      "id": "A06",
+      "category": "answerable",
+      "query": "What is the specified torque for a 3/4 inch Class 150 spiral wound gasket bolt?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7169445961593351,
+      "retrieved_sources": [
+        "13-gasket-replacement.md",
+        "13-gasket-replacement.md",
+        "13-gasket-replacement.md"
+      ],
+      "retrieved_scores": [
+        0.7169445961593351,
+        0.7039950052717978,
+        0.5930106353050316
+      ],
+      "retrieval_ms": 84.81516700703651,
+      "generation_ms": 1199.7251250140835,
+      "total_ms": 1284.5547499891836,
+      "answer": "The specified torque for a 3/4 inch Class 150 spiral wound gasket bolt is 170 Nm.",
+      "error": null
+    },
+    {
+      "id": "A07",
+      "category": "answerable",
+      "query": "How long must the fire watch remain after hot work is completed?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7343790673325351,
+      "retrieved_sources": [
+        "16-hot-work-permit.md",
+        "16-hot-work-permit.md",
+        "16-hot-work-permit.md"
+      ],
+      "retrieved_scores": [
+        0.7343790673325351,
+        0.6614633912396071,
+        0.6371510127768587
+      ],
+      "retrieval_ms": 68.81762499688193,
+      "generation_ms": 989.8678750032559,
+      "total_ms": 1058.717334002722,
+      "answer": "The fire watch must remain for minimum 60 minutes after work completion.",
+      "error": null
+    },
+    {
+      "id": "A08",
+      "category": "answerable",
+      "query": "What action is required when corrosion wall loss is classified as critical?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.6443295849410507,
+      "retrieved_sources": [
+        "17-corrosion-inspection.md",
+        "17-corrosion-inspection.md",
+        "17-corrosion-inspection.md"
+      ],
+      "retrieved_scores": [
+        0.6443295849410507,
+        0.6262274429180845,
+        0.6075678401377629
+      ],
+      "retrieval_ms": 65.18737500300631,
+      "generation_ms": 571.0111249936745,
+      "total_ms": 636.2080419785343,
+      "answer": "Immediate isolation, emergency repair should be taken.",
+      "error": null
+    },
+    {
+      "id": "A09",
+      "category": "answerable",
+      "query": "What methane concentration range in air is described as flammable during purging?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7249899986124425,
+      "retrieved_sources": [
+        "19-purging-procedures.md",
+        "19-purging-procedures.md",
+        "19-purging-procedures.md"
+      ],
+      "retrieved_scores": [
+        0.7249899986124425,
+        0.6968653189831596,
+        0.564403978057448
+      ],
+      "retrieval_ms": 67.51699998858385,
+      "generation_ms": 835.6941250094678,
+      "total_ms": 903.2258749939501,
+      "answer": "The methane concentration range in air that is described as flammable during purging is between 5 and 15%.",
+      "error": null
+    },
+    {
+      "id": "A10",
+      "category": "answerable",
+      "query": "How often should a spring-loaded pressure safety valve be tested?",
+      "passed": true,
+      "retrieval_hit": true,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.7445641287901916,
+      "retrieved_sources": [
+        "18-relief-valve-testing.md",
+        "18-relief-valve-testing.md",
+        "18-relief-valve-testing.md"
+      ],
+      "retrieved_scores": [
+        0.7445641287901916,
+        0.6727224858638938,
+        0.6506463644169078
+      ],
+      "retrieval_ms": 65.09583300794475,
+      "generation_ms": 1009.2277499788906,
+      "total_ms": 1074.3637080013286,
+      "answer": "A spring-loaded pressure safety valve should be tested every 12 months.",
+      "error": null
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "query": "What is the company's office Wi-Fi password?",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": true,
+      "top_score": 0.3823254581892206,
+      "retrieved_sources": [
+        "15-meter-installation.md",
+        "20-no-gas-flow-decision-tree.md",
+        "04-pre-inspection-checklist.md"
+      ],
+      "retrieved_scores": [
+        0.3823254581892206,
+        0.36905912933759794,
+        0.3082562975775205
+      ],
+      "retrieval_ms": 73.57979199150577,
+      "generation_ms": 0.0,
+      "total_ms": 73.59154202276841,
+      "answer": "I don't have that information in the local knowledge base.",
+      "error": null
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "query": "Who is the current chief executive officer of the company?",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": true,
+      "top_score": 0.2758292628581239,
+      "retrieved_sources": [
+        "15-meter-installation.md",
+        "20-no-gas-flow-decision-tree.md",
+        "14-cathodic-protection.md"
+      ],
+      "retrieved_scores": [
+        0.2758292628581239,
+        0.2756360778406718,
+        0.24809203596979357
+      ],
+      "retrieval_ms": 67.00954202096909,
+      "generation_ms": 0.0,
+      "total_ms": 67.01529200654477,
+      "answer": "I don't have that information in the local knowledge base.",
+      "error": null
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "query": "How many paid vacation days do employees receive?",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": true,
+      "top_score": 0.21325099945339873,
+      "retrieved_sources": [
+        "05-ppe-requirements.md",
+        "16-hot-work-permit.md",
+        "04-pre-inspection-checklist.md"
+      ],
+      "retrieved_scores": [
+        0.21325099945339873,
+        0.18631217465532685,
+        0.18238692751653093
+      ],
+      "retrieval_ms": 66.97962500038557,
+      "generation_ms": 0.0,
+      "total_ms": 66.9864579977002,
+      "answer": "I don't have that information in the local knowledge base.",
+      "error": null
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "query": "What engine oil grade should be used in a diesel delivery truck?",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": true,
+      "top_score": 0.352880459019973,
+      "retrieved_sources": [
+        "11-compressor-maintenance.md",
+        "20-no-gas-flow-decision-tree.md",
+        "15-meter-installation.md"
+      ],
+      "retrieved_scores": [
+        0.352880459019973,
+        0.3302653367243623,
+        0.32261884945396163
+      ],
+      "retrieval_ms": 64.46908402722329,
+      "generation_ms": 0.0,
+      "total_ms": 64.47333298274316,
+      "answer": "I don't have that information in the local knowledge base.",
+      "error": null
+    },
+    {
+      "id": "E01",
+      "category": "edge_empty",
+      "query": "",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": false,
+      "top_score": null,
+      "retrieved_sources": [],
+      "retrieved_scores": [],
+      "retrieval_ms": 0.02129099448211491,
+      "generation_ms": 0.0,
+      "total_ms": 0.02129099448211491,
+      "answer": "",
+      "error": "Query cannot be empty"
+    },
+    {
+      "id": "E02",
+      "category": "edge_empty",
+      "query": "   ",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": null,
+      "fallback_used": false,
+      "top_score": null,
+      "retrieved_sources": [],
+      "retrieved_scores": [],
+      "retrieval_ms": 0.0017499842215329409,
+      "generation_ms": 0.0,
+      "total_ms": 0.0017499842215329409,
+      "answer": "",
+      "error": "Query cannot be empty"
+    },
+    {
+      "id": "E03",
+      "category": "edge_general",
+      "query": "Summarize the most important safety precautions for gas field work.",
+      "passed": true,
+      "retrieval_hit": null,
+      "answer_term_hit": true,
+      "fallback_used": false,
+      "top_score": 0.631926994101855,
+      "retrieved_sources": [
+        "05-ppe-requirements.md",
+        "09-fault-codes-gas-detectors.md",
+        "01-gas-leak-detection.md"
+      ],
+      "retrieved_scores": [
+        0.631926994101855,
+        0.5708467718940523,
+        0.5664009520366606
+      ],
+      "retrieval_ms": 64.8551249760203,
+      "generation_ms": 1253.2939999946393,
+      "total_ms": 1318.1690000055823,
+      "answer": "To ensure safety in gas field operations, it is crucial to wear appropriate personal protective equipment (PPE) and follow specific safety guidelines. Unauthorized entry into any gas installation site without proper PPE is strictly prohibited. It is essential to inspect and maintain the condition of all equipment being used to prevent damage from unauthorized access. Additionally, it is recommended to avoid using damaged equipment and to replace or repair faulty devices promptly.",
+      "error": null
+    }
+  ]
+}

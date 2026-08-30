@@ -1,0 +1,8 @@
+# Microsoft Learn Windows sekmesi: Windows ML hızlandırmalı SDK.
+foundry-local-sdk-winml==1.2.4; platform_system == "Windows"
+
+# Aynı API'nin macOS/Linux paketi; iki Foundry paketini birlikte kurmayın.
+foundry-local-sdk==1.2.4; platform_system != "Windows"
+
+# Microsoft Learn öğreticisinde açıkça kurulan inference istemcisi.
+openai>=2.24.0

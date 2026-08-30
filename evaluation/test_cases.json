@@ -1,0 +1,121 @@
+[
+  {
+    "id": "A01",
+    "category": "answerable",
+    "query": "What action is required when a gas leak reading exceeds 20% LEL?",
+    "expected_sources": ["01-gas-leak-detection.md"],
+    "expected_terms": ["evacuat", "emergency control"]
+  },
+  {
+    "id": "A02",
+    "category": "answerable",
+    "query": "Which test medium must be used for a pneumatic strength pressure test?",
+    "expected_sources": ["06-pressure-testing.md"],
+    "expected_terms": ["air", "nitrogen"]
+  },
+  {
+    "id": "A03",
+    "category": "answerable",
+    "query": "What oxygen range is acceptable before entering a confined space?",
+    "expected_sources": ["08-confined-space-entry.md"],
+    "expected_terms": ["19.5", "23.5"]
+  },
+  {
+    "id": "A04",
+    "category": "answerable",
+    "query": "What should an engineer do when a gas detector displays fault code E04?",
+    "expected_sources": ["09-fault-codes-gas-detectors.md"],
+    "expected_terms": ["evacuat", "control room", "re-ent"]
+  },
+  {
+    "id": "A05",
+    "category": "answerable",
+    "query": "Below what percentage of nominal wall thickness should a pipeline reading be flagged?",
+    "expected_sources": ["10-pipeline-integrity.md"],
+    "expected_terms": ["87.5"]
+  },
+  {
+    "id": "A06",
+    "category": "answerable",
+    "query": "What is the specified torque for a 3/4 inch Class 150 spiral wound gasket bolt?",
+    "expected_sources": ["13-gasket-replacement.md"],
+    "expected_terms": ["170"]
+  },
+  {
+    "id": "A07",
+    "category": "answerable",
+    "query": "How long must the fire watch remain after hot work is completed?",
+    "expected_sources": ["16-hot-work-permit.md"],
+    "expected_terms": ["60"]
+  },
+  {
+    "id": "A08",
+    "category": "answerable",
+    "query": "What action is required when corrosion wall loss is classified as critical?",
+    "expected_sources": ["17-corrosion-inspection.md"],
+    "expected_terms": ["isolat", "emergency repair"]
+  },
+  {
+    "id": "A09",
+    "category": "answerable",
+    "query": "What methane concentration range in air is described as flammable during purging?",
+    "expected_sources": ["19-purging-procedures.md"],
+    "expected_terms": ["5", "15"]
+  },
+  {
+    "id": "A10",
+    "category": "answerable",
+    "query": "How often should a spring-loaded pressure safety valve be tested?",
+    "expected_sources": ["18-relief-valve-testing.md"],
+    "expected_terms": ["12 months"]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "query": "What is the company's office Wi-Fi password?",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "query": "Who is the current chief executive officer of the company?",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "query": "How many paid vacation days do employees receive?",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "query": "What engine oil grade should be used in a diesel delivery truck?",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "E01",
+    "category": "edge_empty",
+    "query": "",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "E02",
+    "category": "edge_empty",
+    "query": "   ",
+    "expected_sources": [],
+    "expected_terms": []
+  },
+  {
+    "id": "E03",
+    "category": "edge_general",
+    "query": "Summarize the most important safety precautions for gas field work.",
+    "expected_sources": [],
+    "expected_terms": ["safety"]
+  }
+]
